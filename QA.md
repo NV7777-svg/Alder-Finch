@@ -1,6 +1,6 @@
 # Release checks
 
-- The 1080p walkthrough uses live Power BI Desktop recordings with edited pauses, click highlights and captions. The MP4 passed a full decode check.
+- The 1080p walkthrough uses live Power BI Desktop recordings with edited pauses, click highlights, on-screen text and a narrated audio track. The MP4 passed a full decode check.
 
 - Recomputed £8,587,247.02 net sales, 17,582 positive invoices and £523.50 gross average order value in DuckDB. All ten monthly changes reconcile within a penny.
 - Refreshed five embedded tables in Desktop. Refresh reconstructs the historical snapshot.

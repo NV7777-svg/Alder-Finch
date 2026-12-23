@@ -3,11 +3,11 @@
 [Watch the screen recording](alder-finch.mp4) · [Download MP4](alder-finch.mp4?raw=true) · [Timed captions](alder-finch.vtt) · [Open the report](../downloads/)
 
 **1:22 · 1080p · 30 fps**  
-Recorded in Power BI Desktop. The edit removes pauses, highlights clicks and keeps the report’s live transitions. Captions carry the narration. There is no audio track.
+Recorded in Power BI Desktop. The edit removes pauses, highlights clicks and keeps the report’s live transitions. The walkthrough uses an AI voiceover generated with Sound. The WebVTT file follows the spoken narration.
 
-## Timed narration script
+## On-screen guide
 
-| Time | Chapter | Narration |
+| Time | Chapter | On-screen text |
 | --- | --- | --- |
 | 0:00 | Buying Review | Should the team buy more stock or add packing capacity? |
 | 0:05 | Net Sales | November sales rose 36.5% even as the average basket shrank. |
