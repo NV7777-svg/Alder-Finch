@@ -4,9 +4,19 @@
 
 November sales grew **36.5%** while shoppers spent **£21 less per order**. Should a homeware retailer buy more stock, add fulfilment capacity or protect repeat buyers?
 
-[Download the PBIX](https://raw.githubusercontent.com/NV7777-svg/Alder-Finch/1cbf987852146df07a7888d9d728c4f795fdbfd3/downloads/Alder-Finch.pbix) · [Watch the 82-second narrated walkthrough](video/alder-finch.mp4) · [Read the case study](CASE-STUDY.md) · [Browse 13 high-resolution renders](screenshots/)
+[Download the PBIX](https://raw.githubusercontent.com/NV7777-svg/Alder-Finch/1cbf987852146df07a7888d9d728c4f795fdbfd3/downloads/Alder-Finch.pbix) · [Read the case study](CASE-STUDY.md) · [Browse 13 high-resolution renders](screenshots/)
+
+## Narrated walkthrough (82 seconds)
+
+https://github.com/user-attachments/assets/2619596f-4948-42d2-8008-0fc7f523a768
+
+[Open MP4](video/alder-finch.mp4) · [Timed captions](video/alder-finch.vtt) · [Walkthrough guide](video/)
+
+<details><summary>View the dashboard screenshot</summary>
 
 [![Monthly performance and November growth drivers](screenshots/02-overview.png)](screenshots/02-overview.png?raw=true)
+
+</details>
 
 ## Three buying decisions
 
