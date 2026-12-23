@@ -6,3 +6,7 @@
 - Tested Party filtering, the bunting preview, clearing the filter, cake stand and UK right-click drill-throughs, monthly filtering, margins and basket scenarios. Individual Ctrl+click actions were not exhaustively tested.
 - Checked 3,721 distinct products and 27 planning combinations. Shortened chart transitions and added reduced-motion CSS. Behavior depends on the HTML visual host.
 - External images require internet access and may disappear. Individual photos and every product combination have not been manually verified. No cross-device test was performed.
+
+## Gallery production
+
+The 13 gallery images are 2,720 × 1,600 PNG renders of the report’s HTML and SVG measures, evaluated in Power BI Desktop. Native navigation, slicers and charts are recreated for the static previews. Spacing, typography and filter lists can differ from Desktop. Linked artwork varies in resolution. See the [original Desktop captures](https://github.com/NV7777-svg/Alder-Finch/tree/77e15c19e4b491a81dcb7409674f55233fdb8868/screenshots) for the exact interface.

@@ -1,5 +1,7 @@
 # Report gallery
 
+Select a preview to view the **2,720 × 1,600** render. These use the report’s HTML and SVG with recreated Power BI controls. [Original Desktop captures](https://github.com/NV7777-svg/Alder-Finch/tree/77e15c19e4b491a81dcb7409674f55233fdb8868/screenshots) · [Rendering notes](../QA.md#gallery-production)
+
 [![cover](01-cover.png)](01-cover.png)
 
 [![overview](02-overview.png)](02-overview.png)

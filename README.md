@@ -4,9 +4,9 @@
 
 November sales grew **36.5%** while shoppers spent **£21 less per order**. Should a homeware retailer buy more stock, add fulfilment capacity or protect repeat buyers?
 
-[Download the PBIX](https://raw.githubusercontent.com/NV7777-svg/Alder-Finch/1cbf987852146df07a7888d9d728c4f795fdbfd3/downloads/Alder-Finch.pbix) · [Watch the 44-second walkthrough](video/alder-finch.mp4) · [Read the case study](CASE-STUDY.md) · [Browse 13 pages](screenshots/)
+[Download the PBIX](https://raw.githubusercontent.com/NV7777-svg/Alder-Finch/1cbf987852146df07a7888d9d728c4f795fdbfd3/downloads/Alder-Finch.pbix) · [Watch the 44-second walkthrough](video/alder-finch.mp4) · [Read the case study](CASE-STUDY.md) · [Browse 13 high-resolution renders](screenshots/)
 
-![Monthly performance and November growth drivers](screenshots/02-overview.png)
+[![Monthly performance and November growth drivers](screenshots/02-overview.png)](screenshots/02-overview.png?raw=true)
 
 ## Three buying decisions
 
@@ -36,8 +36,10 @@ Use the menu for **RFM** (who to contact), **Cohorts** (when buyers return) and 
 
 </details>
 
-![Catalogue with product search, category filters and reference photos](screenshots/05-products.png)
+[![Catalogue with product search, category filters and reference photos](screenshots/05-products.png)](screenshots/05-products.png?raw=true)
 
 [SQL analysis](sql/) · [DAX measures](dax/) · [QA notes](QA.md) · [Download and checksum](downloads/README.md)
 
 Alder & Finch is fictional. The analysis uses Daqing Chen’s [Online Retail](https://doi.org/10.24432/C5BW33) dataset from UCI under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Transactions were cleaned and aggregated for January–November 2011. [Third-party photography](screenshots/README.md) is illustrative and outside the dataset licence.
+
+*Previews are high-resolution report renders with recreated native controls. [View the original Desktop captures](https://github.com/NV7777-svg/Alder-Finch/tree/77e15c19e4b491a81dcb7409674f55233fdb8868/screenshots).*
