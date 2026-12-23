@@ -1,0 +1,1 @@
+Credit value = SUM(Ledger[Credits])

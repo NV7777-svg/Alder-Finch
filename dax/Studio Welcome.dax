@@ -1,0 +1,1 @@
+Studio Welcome = CALCULATE(SELECTEDVALUE(Studio[Markup]),Studio[Topic]="Welcome")

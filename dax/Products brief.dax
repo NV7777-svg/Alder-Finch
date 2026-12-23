@@ -1,0 +1,1 @@
+Products brief = CALCULATE(SELECTEDVALUE(Brief[Markup]),Brief[Topic]="Products")

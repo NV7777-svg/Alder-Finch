@@ -1,0 +1,1 @@
+Studio Segments = CALCULATE(SELECTEDVALUE(Studio[Markup]),Studio[Topic]="Segments")

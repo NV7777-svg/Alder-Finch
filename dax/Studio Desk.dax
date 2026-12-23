@@ -1,0 +1,1 @@
+Studio Desk = CALCULATE(SELECTEDVALUE(Studio[Markup]),Studio[Topic]="Desk")

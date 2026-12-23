@@ -1,0 +1,1 @@
+Growth brief = CALCULATE(SELECTEDVALUE(Brief[Markup]),Brief[Topic]="Growth")
