@@ -1,5 +1,7 @@
 # Release checks
 
+- The 1080p walkthrough uses live Power BI Desktop recordings with edited pauses, click highlights and captions. The MP4 passed a full decode check.
+
 - Recomputed £8,587,247.02 net sales, 17,582 positive invoices and £523.50 gross average order value in DuckDB. All ten monthly changes reconcile within a penny.
 - Refreshed five embedded tables in Desktop. Refresh reconstructs the historical snapshot.
 - Reviewed 13 rendered pages. Checked the PBIX archive, opening page, canvas bounds and 113 page destinations programmatically. Reading view exposes eight core tabs. Segments, Retention and Markets remain accessible through the report menu. Product and Market detail are drill-through destinations. All five supporting tabs are hidden in reading view. Desktop edit mode can still display them.
