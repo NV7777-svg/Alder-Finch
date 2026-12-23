@@ -8,7 +8,7 @@ November sales grew **36.5%** while shoppers spent **£21 less per order**. Shou
 
 ## Narrated walkthrough (82 seconds)
 
-[![Watch Alder & Finch — The winter buying meeting](video/alder-finch-cover.png)](https://github.com/user-attachments/assets/1d143f4c-86f0-4f9f-9017-db8c83543e50)
+![Alder & Finch — The winter buying meeting](video/alder-finch-cover.png)
 
 <details>
 <summary><strong>Watch here on GitHub</strong></summary>
