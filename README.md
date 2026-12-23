@@ -8,7 +8,7 @@ November sales grew **36.5%** while shoppers spent **£21 less per order**. Shou
 
 ## Narrated walkthrough (82 seconds)
 
-https://github.com/user-attachments/assets/2619596f-4948-42d2-8008-0fc7f523a768
+https://github.com/user-attachments/assets/1d143f4c-86f0-4f9f-9017-db8c83543e50
 
 [Open MP4](video/alder-finch.mp4) · [Timed captions](video/alder-finch.vtt) · [Walkthrough guide](video/)
 
