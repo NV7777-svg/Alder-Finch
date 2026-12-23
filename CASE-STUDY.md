@@ -10,6 +10,13 @@ Orders rose from 2,040 to 2,769. At October’s average order value, that increa
 
 Start with flexible peak shifts. Ask the operations and web teams for dispatch times and visitor counts to measure service levels and net sales per visitor after credits. At November’s credit rate and basket size, reaching £1.5 million takes 73 additional orders. A 5% smaller basket raises the gap to 222. These are planning assumptions.
 
+<details>
+<summary>How the baseline was chosen</summary>
+
+Across eight monthly tests from April to November, the previous month’s net sales had a mean absolute error of £155,334 versus £185,994 for the three-month average. The plan therefore uses November and holds the credit rate fixed. Eight tests cannot establish holiday seasonality. December actuals are excluded.
+
+</details>
+
 ## Test the margin assumption
 
 Kitchen and table generated £1.35 million net, ahead of Home accents at £1.21 million. With both margins at 30%, Kitchen leads modeled gross profit by £43,037. At 25% for Kitchen and 30% for Home, Home leads by £24,627. Kitchen breaks even with Home at 26.82%.

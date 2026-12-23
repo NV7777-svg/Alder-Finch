@@ -16,7 +16,13 @@ November sales grew **36.5%** while shoppers spent **£21 less per order**. Shou
 | Which products deserve a reorder? | The leading cake stand generated £131,962 net with £8,646 in credits. | Inspect credit reasons and packaging before increasing stock. |
 | How exposed are we to repeat buyers? | Multi-order customers generated 92.8% of identified net sales. | Assign account owners and test a second-order offer against a holdout. |
 
-## Explore the report
+## Run the buying meeting
+
+Start on **Overview**. Use **Growth** to explain November, **Range** and **Products** to challenge the reorder, and **Accounts** to assess exposure. Finish with **Plan** and **Actions**.
+
+<details>
+<summary>Controls and supporting analysis</summary>
+
 
 Open the [Public PBIX](downloads/) in Power BI Desktop on Windows. Ctrl+click the emerald menu in edit mode. The embedded snapshot works without local data files.
 
@@ -25,6 +31,10 @@ Open the [Public PBIX](downloads/) in Power BI Desktop on Windows. Ctrl+click th
 3. In **Products**, filter by category and click a card. Right-click a ranked row and choose **Drill through → Product detail** for the full profile.
 4. In **Markets**, right-click a market bar and drill through. Select a month to recalculate weekday credit rates.
 5. In **Plan**, change basket size and check the orders needed to reach the target.
+
+Use the menu for **RFM** (who to contact), **Cohorts** (when buyers return) and **Markets** (where credits arise). Those tabs are hidden in reading view.
+
+</details>
 
 ![Catalogue with product search, category filters and reference photos](screenshots/05-products.png)
 
