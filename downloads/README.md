@@ -8,6 +8,6 @@ The five imported tables use embedded snapshots. Refresh reloads the same histor
 
 Run `Get-FileHash .\Alder-Finch.pbix -Algorithm SHA256` from the download directory in PowerShell.
 
-Expected size is 4,854,309 bytes.
+Expected size is 4,852,968 bytes.
 
-SHA-256 `4d39d203e9e2d0cc493b753ad926c8bfe5c1093fe831c9761e4e975d11e80e16`
+SHA-256 `23f538d714bdde5dba5383dd83ddfabd364675325f49b73519dad7405dd9c1a9`
