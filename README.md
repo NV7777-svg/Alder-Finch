@@ -1,0 +1,33 @@
+# Alder & Finch · The winter buying meeting
+
+**Power BI · DuckDB SQL · DAX · HTML and SVG**
+
+November sales grew **36.5%** while shoppers spent **£21 less per order**. Should a homeware retailer buy more stock, add fulfilment capacity or protect repeat buyers?
+
+[Download the PBIX](https://raw.githubusercontent.com/NV7777-svg/Alder-Finch/main/downloads/Alder-Finch.pbix) · [Watch the 44-second walkthrough](video/alder-finch.mp4) · [Read the case study](CASE-STUDY.md) · [Browse 13 pages](screenshots/)
+
+![Monthly performance and November growth drivers](screenshots/02-overview.png)
+
+## Three buying decisions
+
+| Question | Evidence | Proposed action |
+| --- | --- | --- |
+| Can we handle another peak? | November brought 729 additional orders. | Test flexible shifts before adding permanent capacity. |
+| Which products deserve a reorder? | The leading cake stand generated £131,962 net with £8,646 in credits. | Inspect credit reasons and packaging before increasing stock. |
+| How exposed are we to repeat buyers? | Multi-order customers generated 92.8% of identified net sales. | Assign account owners and test a second-order offer against a holdout. |
+
+## Explore the report
+
+Open the [Public PBIX](downloads/) in Power BI Desktop on Windows. Ctrl+click the emerald menu in edit mode. The embedded snapshot works without local data files.
+
+1. Choose **Growth** and select a month to separate volume, basket and credit effects.
+2. In **Range**, lower the assumed kitchen margin to 25% and watch the decision change.
+3. In **Products**, filter by category and click a card. Right-click a ranked row and choose **Drill through → Product detail** for the full profile.
+4. In **Markets**, right-click a market bar and drill through. Select a month to recalculate weekday credit rates.
+5. In **Plan**, change basket size and check the orders needed to reach the target.
+
+![Catalogue with product search, category filters and reference photos](screenshots/05-products.png)
+
+[SQL analysis](sql/) · [DAX measures](dax/) · [QA notes](QA.md) · [Download and checksum](downloads/README.md)
+
+Alder & Finch is fictional. The analysis uses Daqing Chen’s [Online Retail](https://doi.org/10.24432/C5BW33) dataset from UCI under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Transactions were cleaned and aggregated for January–November 2011. [Third-party photography](screenshots/README.md) is illustrative and outside the dataset licence.

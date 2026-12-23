@@ -1,0 +1,8 @@
+# Release checks
+
+- Recomputed £8,587,247.02 net sales, 17,582 positive invoices and £523.50 gross average order value in DuckDB. All ten monthly changes reconcile within a penny.
+- Refreshed five embedded tables in Desktop. Refresh reconstructs the historical snapshot.
+- Reviewed 13 rendered pages. Checked the PBIX archive, opening page, canvas bounds and 113 page destinations programmatically. Both detail pages are hidden in reading view.
+- Tested Party filtering, the bunting preview, clearing the filter, cake stand and UK right-click drill-throughs, monthly filtering, margins and basket scenarios. Individual Ctrl+click actions were not exhaustively tested.
+- Checked 3,721 distinct products and 27 planning combinations. Shortened chart transitions and added reduced-motion CSS. Behavior depends on the HTML visual host.
+- External images require internet access and may disappear. Individual photos and every product combination have not been manually verified. No cross-device test was performed.
