@@ -8,3 +8,33 @@ Thumbs.db
 *.pbix.bak
 *.pbix.tmp
 ~*.pbix
+
+# Local environment files (never commit live values)
+.env
+.env.*
+!.env.example
+!.env.template
+.envrc
+
+# Credentials and private key material
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+id_ecdsa
+credentials.json
+secrets.json
+service-account.json
+service_account.json
+*.credentials.json
+*.secrets.json
+.npmrc
+.pypirc
+.netrc
+.aws/
+.ssh/
+.gnupg/
