@@ -6,7 +6,7 @@ November sales grew **36.5%** while shoppers spent **£21 less per order**. Shou
 
 [Live preview](https://nv7777-svg.github.io/Alder-Finch/) · [Download the PBIX](https://raw.githubusercontent.com/NV7777-svg/Alder-Finch/1cbf987852146df07a7888d9d728c4f795fdbfd3/downloads/Alder-Finch.pbix) · [Read the case study](CASE-STUDY.md) · [Browse 13 high-resolution renders](screenshots/)
 
-The live preview is a static page at the repository root. It becomes available at that URL after GitHub Pages is enabled for `main` / root.
+The live preview is a static page at the repository root. It becomes available at that URL after GitHub Pages is enabled for `main` / root. The stylesheet is loaded as `styles.css?v=20261226-2`; change that query string on every Pages deploy so browsers fetch the new CSS.
 
 ## Narrated walkthrough (82 seconds)
 

@@ -12,3 +12,5 @@
 ## Gallery production
 
 The 13 gallery images are 2,720 × 1,600 PNG renders of the report’s HTML and SVG measures, evaluated in Power BI Desktop. Native navigation, slicers and charts are recreated for the static previews. Spacing, typography and filter lists can differ from Desktop. Linked artwork varies in resolution. See the [original Desktop captures](https://github.com/NV7777-svg/Alder-Finch/tree/77e15c19e4b491a81dcb7409674f55233fdb8868/screenshots) for the exact interface.
+
+The Actions page still combines the capacity test with a lighting and gift-bundle offer. Re-export `screenshots/11-actions.png` from Power BI Desktop on Windows after giving the capacity test its own dispatch-time and orders-shipped-on-time rule. The website uses cropped copies in `assets/web/` and does not redraw the Power BI visual.
