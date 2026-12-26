@@ -4,7 +4,9 @@
 
 November sales grew **36.5%** while shoppers spent **£21 less per order**. Should a homeware retailer buy more stock, add fulfilment capacity or protect repeat buyers?
 
-[Download the PBIX](https://raw.githubusercontent.com/NV7777-svg/Alder-Finch/1cbf987852146df07a7888d9d728c4f795fdbfd3/downloads/Alder-Finch.pbix) · [Read the case study](CASE-STUDY.md) · [Browse 13 high-resolution renders](screenshots/)
+[Live preview](https://nv7777-svg.github.io/Alder-Finch/) · [Download the PBIX](https://raw.githubusercontent.com/NV7777-svg/Alder-Finch/1cbf987852146df07a7888d9d728c4f795fdbfd3/downloads/Alder-Finch.pbix) · [Read the case study](CASE-STUDY.md) · [Browse 13 high-resolution renders](screenshots/)
+
+The live preview is a static page at the repository root. It becomes available at that URL after GitHub Pages is enabled for `main` / root.
 
 ## Narrated walkthrough (82 seconds)
 
