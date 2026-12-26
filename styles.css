@@ -214,6 +214,10 @@ h3 {
   gap: 0.65rem;
 }
 
+#download .hero-actions {
+  margin-top: 1.1rem;
+}
+
 .button {
   display: inline-flex;
   align-items: center;
@@ -324,6 +328,55 @@ h3 {
 
 .section-copy p:last-child {
   margin-bottom: 0;
+}
+
+.bullet-list {
+  max-width: 46rem;
+  margin: 0.15rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bullet-list li {
+  position: relative;
+  margin: 0;
+  padding: 0.22rem 0 0.22rem 1.15rem;
+  line-height: 1.45;
+}
+
+.bullet-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62rem;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.card .bullet-list {
+  max-width: none;
+  margin-top: 0.35rem;
+}
+
+.card .bullet-list li {
+  padding-top: 0.18rem;
+  padding-bottom: 0.18rem;
+  font-size: 0.95rem;
+}
+
+.card .bullet-list li::before {
+  top: 0.58rem;
+  background: var(--terracotta);
+}
+
+.site-footer .bullet-list {
+  max-width: 52rem;
+}
+
+.site-footer .bullet-list li {
+  color: var(--muted);
 }
 
 .cards {
@@ -503,13 +556,8 @@ h3 {
   font-size: 0.92rem;
 }
 
-.site-footer p {
-  max-width: 52rem;
-  margin: 0 0 0.75rem;
-}
-
-.site-footer p:last-child {
-  margin-bottom: 0;
+.site-footer .bullet-list {
+  margin-top: 0;
 }
 
 @media (max-width: 900px) {
