@@ -28,11 +28,12 @@
 
   var CAMERA = [
     { t: 0.0, z: 0, x: 0, y: 0, ry: 0 },
-    { t: 0.08, z: 160, x: 0, y: -8, ry: 0 },
-    { t: 0.14, z: 520, x: 0, y: 0, ry: 0 },
-    { t: 0.2, z: 780, x: -30, y: 10, ry: 3.5 },
-    { t: 0.32, z: 1040, x: 24, y: 0, ry: -2.8 },
-    { t: 0.48, z: 1320, x: -18, y: 8, ry: 2.6 },
+    { t: 0.06, z: 30, x: 0, y: 0, ry: 0 },
+    { t: 0.09, z: 70, x: 18, y: 0, ry: 0 },
+    { t: 0.15, z: 640, x: 70, y: 0, ry: 0 },
+    { t: 0.2, z: 780, x: 20, y: 8, ry: 2.4 },
+    { t: 0.32, z: 1040, x: 16, y: 0, ry: -2.2 },
+    { t: 0.48, z: 1320, x: 12, y: 6, ry: 2.0 },
     { t: 0.64, z: 1580, x: 0, y: 0, ry: 0 },
     { t: 0.78, z: 1760, x: 0, y: 0, ry: 0 },
     { t: 0.9, z: 1480, x: 0, y: 12, ry: 0 },
@@ -103,8 +104,15 @@
     var span = end - start;
     var u = (progress - start) / span;
     if (u <= 0 || u >= 1) return 0;
-    if (u < 0.16) return u / 0.16;
-    if (u > 0.84) return (1 - u) / 0.16;
+    if (u < 0.18) return u / 0.18;
+    if (u > 0.82) return (1 - u) / 0.18;
+    return 1;
+  }
+
+  function fadeWindow(progress, enter, holdStart, holdEnd, exit) {
+    if (progress <= enter || progress >= exit) return 0;
+    if (progress < holdStart) return (progress - enter) / (holdStart - enter || 1);
+    if (progress > holdEnd) return (exit - progress) / (exit - holdEnd || 1);
     return 1;
   }
 
@@ -133,14 +141,14 @@
 
   function planeState(progress, start, end, farZ, nearZ, rot) {
     var local = (progress - start) / (end - start);
-    var visible = chapterOpacity(progress, start - 0.04, end + 0.02);
+    var visible = fadeWindow(progress, start, start + 0.035, end - 0.035, end);
     var depth = smoothstep(clamp(local, 0, 1));
     var tilt = window.innerWidth <= 860 ? 0 : rot;
     return {
       opacity: visible,
       z: lerp(farZ, nearZ, depth),
       ry: lerp(tilt, tilt * -0.35, depth),
-      scale: lerp(0.86, 1.02, depth)
+      scale: lerp(0.86, 1.0, depth)
     };
   }
 
@@ -156,47 +164,50 @@
       "translate3d(" + cam.x + "px, " + cam.y + "px, " + cam.z + "px) rotateY(" + cam.ry + "deg)";
 
     var mobile = mobileCam;
-    var coverPass = clamp((progress - 0.08) / 0.08, 0, 1);
-    planes.cover.style.left = progress > 0.82 && !mobile ? "72%" : "";
-    planes.cover.style.width = progress > 0.82 && !mobile ? "min(36vw, 520px)" : "";
-    var coverScaleMax = mobile ? 1.08 : 1.22;
-    if (progress < 0.18) {
+    planes.cover.style.left = progress > 0.82 && !mobile ? "70%" : "";
+    planes.cover.style.width = progress > 0.82 && !mobile ? "min(28vw, 420px)" : "";
+    var coverZoom = smoothstep(clamp((progress - 0.09) / 0.055, 0, 1));
+    var coverFade = progress <= 0.125 ? 1 : 1 - clamp((progress - 0.125) / 0.03, 0, 1);
+    var coverScaleMax = mobile ? 1.06 : 1.1;
+    if (progress < 0.16) {
       setPlane(planes.cover, {
-        opacity: 1 - coverPass,
-        z: lerp(-420, 180, smoothstep(clamp(progress / 0.16, 0, 1))),
-        ry: lerp(-4, 0, clamp(progress / 0.16, 0, 1)),
-        scale: lerp(0.92, coverScaleMax, smoothstep(clamp(progress / 0.16, 0, 1)))
+        opacity: coverFade,
+        z: lerp(-420, 80, coverZoom),
+        ry: lerp(-3, 0, coverZoom),
+        scale: lerp(0.92, coverScaleMax, coverZoom)
       });
-    } else if (progress > 0.82) {
+    } else if (progress > 0.86) {
       if (mobile) {
-        setPlane(planes.cover, { opacity: 0, z: -720, ry: 0, scale: 0.7 });
+        setPlane(planes.cover, { opacity: 0, z: -980, ry: 0, scale: 0.7 });
       } else {
-        var pull = smoothstep(clamp((progress - 0.82) / 0.12, 0, 1));
+        var pull = smoothstep(clamp((progress - 0.86) / 0.08, 0, 1));
         setPlane(planes.cover, {
-          opacity: 0.34 + pull * 0.4,
-          z: lerp(-280, -720, pull),
+          opacity: 0.42 + pull * 0.4,
+          z: lerp(-1080, -1240, pull),
           ry: lerp(0, -4, pull),
-          scale: lerp(0.92, 0.7, pull)
+          scale: lerp(0.92, 0.84, pull)
         });
       }
     } else {
       setPlane(planes.cover, { opacity: 0, z: -420, ry: 0, scale: 0.92 });
     }
 
-    setPlane(planes.overview, planeState(progress, 0.16, 0.32, -980, -620, 8));
-    setPlane(planes.growth, planeState(progress, 0.18, 0.34, -1180, -760, -10));
-    setPlane(planes.margins, planeState(progress, 0.32, 0.48, -1280, -860, 7));
-    setPlane(planes.product, planeState(progress, 0.34, 0.5, -1480, -980, -9));
-    setPlane(planes.accounts, planeState(progress, 0.48, 0.64, -1560, -1040, 6));
-    setPlane(planes.actions, planeState(progress, 0.5, 0.66, -1760, -1180, -8));
+    setPlane(planes.overview, planeState(progress, 0.16, 0.315, -980, -640, 6));
+    setPlane(planes.growth, planeState(progress, 0.175, 0.315, -1180, -780, -8));
+    setPlane(planes.margins, planeState(progress, 0.325, 0.475, -1280, -880, 6));
+    setPlane(planes.product, planeState(progress, 0.34, 0.475, -1480, -1000, -8));
+    setPlane(planes.accounts, planeState(progress, 0.485, 0.635, -1560, -1060, 5));
+    setPlane(planes.actions, planeState(progress, 0.5, 0.635, -1760, -1200, -7));
 
     var active = chapterAt(progress);
     chapters.forEach(function (chapter) {
       var id = Number(chapter.getAttribute("data-chapter"));
       var spec = CHAPTERS[id - 1];
       var opacity = chapterOpacity(progress, spec.start, spec.end);
-      if (id === 1 && progress < 0.02) opacity = 1;
-      if (id === 1) opacity *= 1 - clamp((progress - 0.07) / 0.07, 0, 1);
+      if (id === 1) opacity = progress < 0.055 ? 1 : 1 - clamp((progress - 0.055) / 0.035, 0, 1);
+      if (id === 2) opacity = fadeWindow(progress, 0.158, 0.19, 0.29, 0.32);
+      if (id === 3) opacity = fadeWindow(progress, 0.33, 0.36, 0.45, 0.48);
+      if (id === 4) opacity = fadeWindow(progress, 0.49, 0.52, 0.61, 0.64);
       if (id === 6 && progress > 0.96) opacity = 1;
       chapter.style.opacity = String(opacity);
       var interactive = opacity > 0.35 && (id === 5 || id === 6);
