@@ -4,11 +4,11 @@ Alder & Finch is a fictional UK homeware merchant. Its November net sales reache
 
 ## Protect capacity first
 
-Orders rose from 2,040 to 2,769. At October’s average order value, that increase added £412,735. Gross basket value fell from £566.17 to £545.14, subtracting £58,218 across November orders. Lower posted credits added £36,535. All three effects reconcile to the increase after rounding.
+Orders rose from 2,040 to 2,769. At October’s average order value, that increase added £412,735. Average gross order value fell from £566.17 to £545.14, subtracting £58,218 across November orders. Lower posted credits added £36,535. All three effects reconcile to the increase after rounding.
 
 ![Monthly revenue bridge](screenshots/03-growth.png)
 
-Start with flexible peak shifts. Ask the operations and web teams for dispatch times and visitor counts to measure service levels and net sales per visitor after credits. At November’s credit rate and basket size, reaching £1.5 million takes 73 additional orders. A 5% smaller basket raises the gap to 222. These are planning assumptions.
+Start with flexible peak shifts. Measure dispatch time and orders shipped on time. Keep the extra shifts only if dispatch times hold. Treat any lighting or gift-bundle offer as a separate test, with its own contribution-per-visitor rule. At November’s credit rate and basket size, reaching £1.5 million takes 73 additional orders. A 5% smaller basket raises the gap to 222. These are planning assumptions.
 
 <details>
 <summary>How the baseline was chosen</summary>

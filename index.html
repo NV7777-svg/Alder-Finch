@@ -8,7 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&amp;display=swap">
-  <link rel="stylesheet" href="styles.css">
+  <!-- Bump the stylesheet query string on every GitHub Pages deploy. -->
+  <link rel="stylesheet" href="styles.css?v=20261226-2">
   <link rel="icon" href="screenshots/01-cover.png">
 </head>
 <body>
@@ -37,8 +38,8 @@
     <section class="hero wrap" id="top">
       <div class="hero-grid">
         <div>
-          <p class="eyebrow">Power BI · DuckDB SQL · DAX · HTML and SVG</p>
-          <h1>Alder &amp; Finch</h1>
+          <p class="eyebrow">Alder &amp; Finch</p>
+          <h1>Orders rose, baskets shrank</h1>
           <p class="lede">November sales rose while shoppers spent less per order. Should a homeware retailer buy more stock, add fulfilment capacity or protect repeat buyers?</p>
           <div class="hero-actions">
             <a class="button button-primary" href="downloads/Alder-Finch.pbix" download>Download the PBIX</a>
@@ -46,64 +47,76 @@
           </div>
         </div>
         <figure class="hero-visual">
-          <img src="screenshots/01-cover.png" width="2720" height="1600" alt="Alder &amp; Finch report cover: The winter buying meeting, January to November 2011.">
+          <img src="assets/web/02-overview.png" width="2720" height="1460" alt="Overview chart: monthly net revenue and the November change of £391,052.">
         </figure>
       </div>
     </section>
 
     <section class="wrap" aria-label="Period totals from the Overview page">
       <div class="metrics">
-        <div class="metric"><span>Net revenue</span><strong>£8.59m</strong></div>
-        <div class="metric"><span>Purchase invoices</span><strong>17,582</strong></div>
-        <div class="metric"><span>Gross order value</span><strong>£523.50</strong></div>
-        <div class="metric"><span>Credits / gross</span><strong>6.7%</strong></div>
-        <div class="metric"><span>November vs October</span><strong>+36.5%</strong></div>
+        <div class="metric">
+          <span>Net revenue</span>
+          <strong>£8.59m</strong>
+          <small>January–November 2011, after credits</small>
+        </div>
+        <div class="metric">
+          <span>Purchase invoices</span>
+          <strong>17,582</strong>
+          <small>Positive invoices in the analysis window</small>
+        </div>
+        <div class="metric">
+          <span>Average gross order value</span>
+          <strong>£523.50</strong>
+          <small>Gross sales divided by purchase invoices</small>
+        </div>
+        <div class="metric">
+          <span>Credits / gross</span>
+          <strong>6.7%</strong>
+          <small>£616,899 credits on £9,204,146 gross sales</small>
+        </div>
+        <div class="metric">
+          <span>November vs October</span>
+          <strong>+36.5%</strong>
+          <small>November net sales up £391,052</small>
+        </div>
       </div>
     </section>
 
     <section class="section section-alt" id="summary">
       <div class="wrap">
+        <aside class="recommendation" aria-labelledby="recommendation-title">
+          <p class="eyebrow">Recommendation</p>
+          <h2 id="recommendation-title">Test peak shifts before a blanket reorder</h2>
+          <p><strong>What to do.</strong> Reserve flexible peak shifts and hold a full stock commitment until dispatch times and orders shipped on time are checked.</p>
+          <p><strong>Why.</strong> November net sales reached £1.46 million, up £391,052, because orders rose from 2,040 to 2,769 while average gross order value fell.</p>
+          <p><strong>Main risk.</strong> Actual profit is unknown. At November’s credit rate and basket size, £1.5 million takes 73 more orders; a 5% smaller basket raises that gap to 222.</p>
+          <p><strong>What to monitor.</strong> Dispatch times, orders shipped on time, the 6.7% credit rate, and average gross order value.</p>
+        </aside>
+
         <p class="eyebrow">Executive summary</p>
         <h2>Should the buying team commit to more stock?</h2>
-        <ul class="bullet-list">
-          <li>Fictional UK homeware merchant, January–November 2011.</li>
-          <li>November net sales reached <strong>£1.46 million</strong>, up <strong>£391,052</strong> from October.</li>
-          <li>A blanket reorder would assume that rise was profitable and likely to persist.</li>
-          <li>Orders rose from <strong>2,040</strong> to <strong>2,769</strong>. At October’s average order value, that added <strong>£412,735</strong>.</li>
-          <li>Gross basket value fell from <strong>£566.17</strong> to <strong>£545.14</strong> (<strong>£21</strong> less per order), subtracting <strong>£58,218</strong>.</li>
-          <li>Lower posted credits added <strong>£36,535</strong>. The three effects reconcile to the increase after rounding.</li>
-        </ul>
+        <div class="section-copy">
+          <p>Alder &amp; Finch is a fictional UK homeware merchant. November net sales reached £1.46 million, up £391,052 from October. A blanket reorder would assume that rise was profitable and likely to persist.</p>
+          <p>Orders rose from 2,040 to 2,769 and added £412,735 at October’s average order value. Average gross order value fell from £566.17 to £545.14, subtracting £58,218. Lower posted credits added £36,535. The three effects reconcile after rounding.</p>
+        </div>
         <div class="cards">
           <article class="card">
             <h3>Protect capacity first</h3>
-            <ul class="bullet-list">
-              <li>Start with flexible peak shifts.</li>
-              <li>At November’s credit rate and basket size, <strong>£1.5 million</strong> takes <strong>73</strong> more orders.</li>
-              <li>A 5% smaller basket raises the gap to <strong>222</strong>.</li>
-            </ul>
+            <p>Start with flexible peak shifts. Measure dispatch time and orders shipped on time. At November’s credit rate and basket size, £1.5 million takes 73 more orders. A 5% smaller basket raises the gap to 222.</p>
           </article>
           <article class="card">
             <h3>Test the margin assumption</h3>
-            <ul class="bullet-list">
-              <li>Kitchen and table: <strong>£1.35 million</strong> net.</li>
-              <li>Home accents: <strong>£1.21 million</strong> net.</li>
-              <li>At a 30% margin on both, Kitchen leads modeled gross profit by <strong>£43,037</strong>.</li>
-              <li>Actual profit is unknown.</li>
-            </ul>
+            <p>Kitchen and table generated £1.35 million net, ahead of Home accents at £1.21 million. At a 30% margin on both, Kitchen leads modeled gross profit by £43,037. Actual profit is unknown.</p>
           </article>
           <article class="card">
             <h3>Protect customer relationships</h3>
-            <ul class="bullet-list">
-              <li>Top ten accounts: <strong>£1.26 million</strong>.</li>
-              <li><strong>17.0%</strong> of identified net sales; <strong>14.7%</strong> of total net sales.</li>
-              <li>Multi-order customers: <strong>92.8%</strong> of identified net sales.</li>
-            </ul>
+            <p>The top ten accounts represent £1.26 million, or 17.0% of identified net sales and 14.7% of total net sales. Multi-order customers generated 92.8% of identified net sales.</p>
           </article>
         </div>
         <figure class="preview-frame">
-          <a href="screenshots/02-overview.png">
-            <img src="screenshots/02-overview.png" width="2720" height="1600" alt="Overview page: monthly net revenue and the November change of £391,052.">
-          </a>
+          <button class="media-open" type="button" data-full="assets/web/02-overview.png" data-caption="Overview · Order growth masks smaller baskets.">
+            <img src="assets/web/02-overview.png" width="2720" height="1460" alt="Overview page: monthly net revenue and the November change of £391,052.">
+          </button>
           <figcaption>Overview · Order growth masks smaller baskets. Net sales deduct credits in the month posted.</figcaption>
         </figure>
       </div>
@@ -113,13 +126,6 @@
       <div class="wrap">
         <p class="eyebrow">Buying meeting</p>
         <h2>Three buying decisions</h2>
-        <ul class="bullet-list">
-          <li>Start on Overview.</li>
-          <li>Use Growth to explain November.</li>
-          <li>Use Range and Products to challenge the reorder.</li>
-          <li>Use Accounts to assess exposure.</li>
-          <li>Finish with Plan and Actions.</li>
-        </ul>
         <div class="table-scroll">
           <table class="decision-table">
             <thead>
@@ -133,11 +139,11 @@
               <tr>
                 <td>Can we handle another peak?</td>
                 <td>November order volume jumped with the sales rise.</td>
-                <td>Test flexible shifts before adding permanent capacity.</td>
+                <td>Test flexible shifts. Measure dispatch time and orders shipped on time before adding permanent capacity.</td>
               </tr>
               <tr>
                 <td>Which products deserve a reorder?</td>
-                <td>The leading cake stand generated <strong>£131,962</strong> net with <strong>£8,646</strong> in credits.</td>
+                <td>The leading cake stand generated £131,962 net with £8,646 in credits.</td>
                 <td>Inspect credit reasons and packaging before increasing stock.</td>
               </tr>
               <tr>
@@ -149,10 +155,10 @@
           </table>
         </div>
         <figure class="preview-frame">
-          <a href="screenshots/11-actions.png">
-            <img src="screenshots/11-actions.png" width="2720" height="1600" alt="Actions page: three decisions for the next 30 days covering operations, customer team and merchandising.">
-          </a>
-          <figcaption>Actions · Three decisions for the next 30 days. Proposed tests only. Profit and campaign lift are unknown.</figcaption>
+          <button class="media-open" type="button" data-full="assets/web/11-actions.png" data-caption="Actions · Capacity test uses dispatch time and orders shipped on time.">
+            <img src="assets/web/11-actions.png" width="2720" height="1460" alt="Actions page: three decisions for the next 30 days covering operations, customer team and merchandising.">
+          </button>
+          <figcaption>Actions · Keep the capacity test on dispatch time and orders shipped on time. The published render still mixes that test with a lighting and gift-bundle offer and needs a Power BI Desktop re-export.</figcaption>
         </figure>
       </div>
     </section>
@@ -161,7 +167,7 @@
       <div class="wrap">
         <p class="eyebrow">Narrated walkthrough · 82 seconds</p>
         <h2>Watch the buying meeting</h2>
-        <p class="section-copy">Recorded in Power BI Desktop at 1080p. Timed captions follow the narration.</p>
+        <p class="section-copy">Start on Overview, then Growth, Range, Products, Accounts, Plan and Actions. Recorded in Power BI Desktop at 1080p. Timed captions follow the narration.</p>
         <div class="walkthrough-grid">
           <div class="walkthrough-player">
             <video controls preload="metadata" poster="video/alder-finch-cover.png" width="1920" height="1080">
@@ -191,61 +197,90 @@
       <div class="wrap">
         <p class="eyebrow">Report gallery</p>
         <h2>Thirteen high-resolution renders</h2>
-        <p class="section-copy">Select a preview to open the full 2,720 × 1,600 render.</p>
-        <div class="gallery">
-          <figure class="gallery-card">
-            <a href="screenshots/01-cover.png"><img src="screenshots/01-cover.png" width="2720" height="1600" alt="Cover page for the winter buying meeting." loading="lazy"></a>
-            <figcaption><strong>Cover</strong> Where should we invest first: fulfilment, stock or customer retention?</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/02-overview.png"><img src="screenshots/02-overview.png" width="2720" height="1600" alt="Overview page with monthly net revenue and November change." loading="lazy"></a>
+        <p class="section-copy">Four key views are shown first. Select a preview to open it larger.</p>
+        <div class="gallery" id="gallery-grid">
+          <figure class="gallery-card" data-key="true">
+            <button class="media-open" type="button" data-full="assets/web/02-overview.png" data-caption="Overview · Monthly net revenue and the November bridge.">
+              <img src="assets/web/02-overview.png" width="2720" height="1460" alt="Overview page with monthly net revenue and November change.">
+            </button>
             <figcaption><strong>Overview</strong> Monthly net revenue and the November bridge.</figcaption>
           </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/03-growth.png"><img src="screenshots/03-growth.png" width="2720" height="1600" alt="Growth page explaining November versus October net revenue." loading="lazy"></a>
+          <figure class="gallery-card" data-key="true">
+            <button class="media-open" type="button" data-full="assets/web/03-growth.png" data-caption="Growth · November orders, basket value and the sales bridge.">
+              <img src="assets/web/03-growth.png" width="2720" height="1460" alt="Growth page explaining November versus October net revenue.">
+            </button>
             <figcaption><strong>Growth</strong> November orders, basket value and the sales bridge.</figcaption>
           </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/04-margins.png"><img src="screenshots/04-margins.png" width="2720" height="1600" alt="Range page comparing Kitchen and Home accents under assumed margins." loading="lazy"></a>
+          <figure class="gallery-card" data-key="true">
+            <button class="media-open" type="button" data-full="assets/web/04-margins.png" data-caption="Range · Kitchen breaks even with Home at 26.82%.">
+              <img src="assets/web/04-margins.png" width="2720" height="1460" alt="Range page comparing Kitchen and Home accents under assumed margins.">
+            </button>
             <figcaption><strong>Range</strong> Kitchen breaks even with Home at 26.82%.</figcaption>
           </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/05-products.png"><img src="screenshots/05-products.png" width="2720" height="1600" alt="Products catalogue with search, category filters and ranked cards." loading="lazy"></a>
-            <figcaption><strong>Products</strong> 245 of 3,721 products shown. Search, category filters and product cards.</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/06-accounts.png"><img src="screenshots/06-accounts.png" width="2720" height="1600" alt="Accounts page showing top-ten account exposure." loading="lazy"></a>
-            <figcaption><strong>Accounts</strong> Exposure if the top ten accounts leave with no replacement sales.</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/07-segments.png"><img src="screenshots/07-segments.png" width="2720" height="1600" alt="RFM segments as of 1 December." loading="lazy"></a>
-            <figcaption><strong>RFM</strong> 152 at-risk buyers with £302,375 net. Call before discounting.</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/08-retention.png"><img src="screenshots/08-retention.png" width="2720" height="1600" alt="Cohort retention heatmap from January to November." loading="lazy"></a>
-            <figcaption><strong>Cohorts</strong> 19.9% of Jan–Oct starters purchased again the next calendar month.</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/09-markets.png"><img src="screenshots/09-markets.png" width="2720" height="1600" alt="Markets page with net sales, gross sales and credit value." loading="lazy"></a>
-            <figcaption><strong>Markets</strong> Net sales £8,587,247, gross sales £9,204,146, credit value £616,899.</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/10-planning.png"><img src="screenshots/10-planning.png" width="2720" height="1600" alt="Planning page showing orders needed to reach the target." loading="lazy"></a>
-            <figcaption><strong>Plan</strong> Default scenario against the planning target.</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/11-actions.png"><img src="screenshots/11-actions.png" width="2720" height="1600" alt="Actions page with three proposed tests for the next 30 days." loading="lazy"></a>
+          <figure class="gallery-card" data-key="true">
+            <button class="media-open" type="button" data-full="assets/web/11-actions.png" data-caption="Actions · Protect peak capacity, recover priority buyers and review the cake stand.">
+              <img src="assets/web/11-actions.png" width="2720" height="1460" alt="Actions page with three proposed tests for the next 30 days.">
+            </button>
             <figcaption><strong>Actions</strong> Protect peak capacity, recover priority buyers and review the cake stand.</figcaption>
           </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/12-product-detail.png"><img src="screenshots/12-product-detail.png" width="2720" height="1600" alt="Product detail for Regency Cakestand 3 Tier." loading="lazy"></a>
+          <figure class="gallery-card is-extra" hidden>
+            <button class="media-open" type="button" data-full="assets/web/01-cover.png" data-caption="Cover · Where should we invest first: fulfilment, stock or customer retention?">
+              <img src="assets/web/01-cover.png" width="2720" height="1460" alt="Cover page for the winter buying meeting." loading="lazy">
+            </button>
+            <figcaption><strong>Cover</strong> Where should we invest first: fulfilment, stock or customer retention?</figcaption>
+          </figure>
+          <figure class="gallery-card is-extra" hidden>
+            <button class="media-open" type="button" data-full="assets/web/05-products.png" data-caption="Products · 245 of 3,721 products shown.">
+              <img src="assets/web/05-products.png" width="2720" height="1460" alt="Products catalogue with search, category filters and ranked cards." loading="lazy">
+            </button>
+            <figcaption><strong>Products</strong> 245 of 3,721 products shown. Search, category filters and product cards.</figcaption>
+          </figure>
+          <figure class="gallery-card is-extra" hidden>
+            <button class="media-open" type="button" data-full="assets/web/06-accounts.png" data-caption="Accounts · Exposure if the top ten accounts leave with no replacement sales.">
+              <img src="assets/web/06-accounts.png" width="2720" height="1460" alt="Accounts page showing top-ten account exposure." loading="lazy">
+            </button>
+            <figcaption><strong>Accounts</strong> Exposure if the top ten accounts leave with no replacement sales.</figcaption>
+          </figure>
+          <figure class="gallery-card is-extra" hidden>
+            <button class="media-open" type="button" data-full="assets/web/07-segments.png" data-caption="RFM · 152 at-risk buyers with £302,375 net.">
+              <img src="assets/web/07-segments.png" width="2720" height="1460" alt="RFM segments as of 1 December." loading="lazy">
+            </button>
+            <figcaption><strong>RFM</strong> 152 at-risk buyers with £302,375 net. Call before discounting.</figcaption>
+          </figure>
+          <figure class="gallery-card is-extra" hidden>
+            <button class="media-open" type="button" data-full="assets/web/08-retention.png" data-caption="Cohorts · 19.9% of Jan–Oct starters purchased again the next calendar month.">
+              <img src="assets/web/08-retention.png" width="2720" height="1460" alt="Cohort retention heatmap from January to November." loading="lazy">
+            </button>
+            <figcaption><strong>Cohorts</strong> 19.9% of Jan–Oct starters purchased again the next calendar month.</figcaption>
+          </figure>
+          <figure class="gallery-card is-extra" hidden>
+            <button class="media-open" type="button" data-full="assets/web/09-markets.png" data-caption="Markets · Net sales £8,587,247, gross sales £9,204,146, credit value £616,899.">
+              <img src="assets/web/09-markets.png" width="2720" height="1460" alt="Markets page with net sales, gross sales and credit value." loading="lazy">
+            </button>
+            <figcaption><strong>Markets</strong> Net sales £8,587,247, gross sales £9,204,146, credit value £616,899.</figcaption>
+          </figure>
+          <figure class="gallery-card is-extra" hidden>
+            <button class="media-open" type="button" data-full="assets/web/10-planning.png" data-caption="Plan · Default scenario against the planning target.">
+              <img src="assets/web/10-planning.png" width="2720" height="1460" alt="Planning page showing orders needed to reach the target." loading="lazy">
+            </button>
+            <figcaption><strong>Plan</strong> Default scenario against the planning target.</figcaption>
+          </figure>
+          <figure class="gallery-card is-extra" hidden>
+            <button class="media-open" type="button" data-full="assets/web/12-product-detail.png" data-caption="Product detail · Regency Cakestand 3 Tier: 1,757 orders, 6.1% credit rate.">
+              <img src="assets/web/12-product-detail.png" width="2720" height="1460" alt="Product detail for Regency Cakestand 3 Tier." loading="lazy">
+            </button>
             <figcaption><strong>Product detail</strong> Regency Cakestand 3 Tier: 1,757 orders, 6.1% credit rate.</figcaption>
           </figure>
-          <figure class="gallery-card">
-            <a href="screenshots/13-market-detail.png"><img src="screenshots/13-market-detail.png" width="2720" height="1600" alt="Market detail for the United Kingdom." loading="lazy"></a>
+          <figure class="gallery-card is-extra" hidden>
+            <button class="media-open" type="button" data-full="assets/web/13-market-detail.png" data-caption="Market detail · United Kingdom net sales £7,144,452 and credit value £539,879.">
+              <img src="assets/web/13-market-detail.png" width="2720" height="1600" alt="Market detail for the United Kingdom." loading="lazy">
+            </button>
             <figcaption><strong>Market detail</strong> United Kingdom net sales £7,144,452 and credit value £539,879.</figcaption>
           </figure>
         </div>
+        <p class="gallery-toggle-wrap">
+          <button class="button button-secondary" type="button" id="gallery-toggle" aria-expanded="false" aria-controls="gallery-grid">Show all 13 views</button>
+        </p>
         <p class="note">Previews are high-resolution report renders with recreated native controls. <a href="https://github.com/NV7777-svg/Alder-Finch/tree/77e15c19e4b491a81dcb7409674f55233fdb8868/screenshots">View the original Desktop captures</a>.</p>
       </div>
     </section>
@@ -254,13 +289,14 @@
       <div class="wrap">
         <p class="eyebrow">Open the report</p>
         <h2>Download the PBIX and inspect the analysis</h2>
-        <ul class="bullet-list">
-          <li>Open the public PBIX in Power BI Desktop on Windows.</li>
-          <li>Ctrl+click the emerald menu in edit mode.</li>
-          <li>The embedded snapshot works without local data files.</li>
-          <li>Expected size: <strong>4,852,968</strong> bytes.</li>
-          <li>SHA-256 <code>23f538d714bdde5dba5383dd83ddfabd364675325f49b73519dad7405dd9c1a9</code></li>
-        </ul>
+        <div class="section-copy">
+          <p>Open the public PBIX in Power BI Desktop on Windows. Ctrl+click the emerald menu in edit mode. The embedded snapshot works without local data files.</p>
+        </div>
+        <details class="checksum">
+          <summary>File size &amp; SHA-256 checksum</summary>
+          <p>Expected size: 4,852,968 bytes.</p>
+          <p>SHA-256 <code>23f538d714bdde5dba5383dd83ddfabd364675325f49b73519dad7405dd9c1a9</code></p>
+        </details>
         <div class="hero-actions">
           <a class="button button-primary" href="downloads/Alder-Finch.pbix" download>Download Alder-Finch.pbix</a>
           <a class="button button-secondary" href="https://github.com/NV7777-svg/Alder-Finch">View NV7777-svg/Alder-Finch</a>
@@ -279,16 +315,22 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <ul class="bullet-list">
-        <li>Alder &amp; Finch is fictional.</li>
-        <li>Analysis uses Daqing Chen’s <a href="https://doi.org/10.24432/C5BW33">Online Retail</a> dataset from UCI under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
-        <li>Transactions were cleaned and aggregated for January–November 2011.</li>
-        <li>Third-party photography is illustrative and outside the dataset licence.</li>
-        <li>The window uses 11 complete months, plus December 2010 history for first observed purchases.</li>
-        <li>December 2011 is incomplete.</li>
-        <li>Anonymous sales count toward revenue but cannot be tracked across purchases.</li>
-      </ul>
+      <h2>Data and method</h2>
+      <p>Alder &amp; Finch is fictional. The analysis uses Daqing Chen’s <a href="https://doi.org/10.24432/C5BW33">Online Retail</a> dataset from UCI under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Transactions were cleaned and aggregated for January–November 2011, with December 2010 history for first observed purchases. December 2011 is incomplete. Anonymous sales count toward revenue but cannot be tracked across purchases. Third-party photography is illustrative and outside the dataset licence.</p>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" tabindex="-1">
+      <button class="lightbox-close" type="button" data-close-lightbox>Close</button>
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous view">Previous</button>
+      <img id="lightbox-image" alt="">
+      <p id="lightbox-caption"></p>
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Next view">Next</button>
+    </div>
+  </div>
+
+  <script src="app.js?v=20261226-2"></script>
 </body>
 </html>
