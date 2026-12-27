@@ -3,7 +3,9 @@ create temp table history as
 select trim(InvoiceNo) inv,upper(trim(StockCode)) sku,upper(trim(Description)) descr,
 InvoiceDate dt, CustomerID::bigint buyer,trim(Country) country, Quantity qty,
 cast(UnitPrice as decimal(16,4))*Quantity amount
-from read_csv_auto('raw.csv',all_varchar=false)
+from read_csv('raw.csv', header=true, auto_detect=false, delim=',', quote='"', escape='"', columns={
+'InvoiceNo':'VARCHAR', 'StockCode':'VARCHAR', 'Description':'VARCHAR', 'Quantity':'BIGINT',
+'InvoiceDate':'TIMESTAMP', 'UnitPrice':'DECIMAL(16,4)', 'CustomerID':'BIGINT', 'Country':'VARCHAR'})
 where UnitPrice>0 and Quantity<>0 and InvoiceDate<'2011-12-01' and InvoiceNo is not null;
 create temp table tx as
 with firsts as (select buyer,min(dt::date) first_day from history where amount>0 group by buyer),
@@ -32,15 +34,15 @@ when regexp_matches(product,'CANDLE|LIGHT|LANTERN') then 'Lighting'
 when regexp_matches(product,'CAKE|MUG|CUP|BOWL|TEA |KITCHEN|PLATE|TRAY|GLASS|CUTLERY|BAKING') then 'Kitchen and table'
 when regexp_matches(product,'BUNTING|PARTY|BALLOON|PAPER CHAIN') then 'Party'
 when regexp_matches(product,'HEART|FRAME|CLOCK|MIRROR|DOORMAT|CUSHION|DECORATION') then 'Home accents'
-else 'Unclassified' end family from p order by net desc,sku;
-create temp table families as select family,sum(net) net,sum(sales) sales,sum(credits) credits,
-sum(coalesce(nov,0)-coalesce(oct_sales,0)) growth from products group by family order by net desc;
+else 'Unclassified' end AS "family" from p order by net desc,sku;
+create temp table families as select "family",sum(net) net,sum(sales) sales,sum(credits) credits,
+sum(coalesce(nov,0)-coalesce(oct_sales,0)) growth from products group by "family" order by net desc;
 create temp table accounts as select buyer,sum(amount) net,count(distinct inv) filter(amount>0) orders,
 row_number() over(order by sum(amount) desc,buyer) pos from tx where buyer is not null group by buyer;
 create temp table exposure as select sum(net) known,sum(net) filter(pos<=1) biggest,sum(net) filter(pos<=10) ten,
 sum(net) filter(pos<=50) fifty,count(*) filter(orders>1) repeaters,count(*) filter(orders=1) single_buyers,
 sum(net) filter(orders>1) repeat_net from accounts;
-copy (select case when country in (select country from tx group by country order by count(*) desc limit 8) then country else 'Other' end as Market,mon as "Month",dow as "Day",sum(gross) Sales,sum(cr) Credits from tx group by 1,2,3 order by 1,2,3) to 'Ledger.csv' (header);
+copy (select case when country in (select country from tx group by country order by count(*) desc,country limit 8) then country else 'Other' end as Market,mon as "Month",dow as "Day",sum(gross) Sales,sum(cr) Credits from tx group by 1,2,3 order by 1,2,3) to 'Ledger.csv' (header);
 
 
 create temp table rfm as

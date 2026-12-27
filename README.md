@@ -27,6 +27,10 @@ https://github.com/user-attachments/assets/1d143f4c-86f0-4f9f-9017-db8c83543e50
 
 </details>
 
+## Reproduce the underlying analysis
+
+Run the [Python + DuckDB reproduction runner](sql/README.md) to download the original UCI dataset, rebuild the analytical ledger and validate the published totals. See the [fulfilment capacity pilot implementation specification](docs/actions-capacity-pilot.md) for the proposed split of capacity and merchandise actions; native PBIX changes are pending.
+
 ## Three buying decisions
 
 | Question | Evidence | Proposed action |

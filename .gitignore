@@ -38,3 +38,12 @@ service_account.json
 .aws/
 .ssh/
 .gnupg/
+
+# Reproduction data and generated outputs
+/build/
+/sql/build/
+.venv/
+__pycache__/
+*.xlsx
+raw.csv
+Ledger.csv
